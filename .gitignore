@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Outputs and artifacts
+outputs/
+models/
+logs/
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# IDE
+.cursor/
+.vscode/
+.idea/
